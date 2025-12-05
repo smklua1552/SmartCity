@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cidades Inteligentes"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:elevation="4dp"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mobilidade urbana eficiente"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/blue_dark" />
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:elevation="4dp"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sustentabilidade e inclusão social"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/blue_dark" />
+
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btnExplorar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explorar"
+            android:textColor="@color/white"
+            android:background="@drawable/button_bg"
+            android:padding="12dp"/>
+
+
+    </LinearLayout>
+
+</ScrollView>
